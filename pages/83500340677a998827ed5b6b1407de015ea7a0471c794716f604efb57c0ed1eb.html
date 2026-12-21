@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample — Micro Analog Inc.</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 20px 16px 36px;
+      font-family: Arial, sans-serif;
+      background-color: #F4F5F7;
+      color: #1A1A1A;
+    }
+    .page-container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card-frame {
+      width: 100%;
+      aspect-ratio: 1.75 / 1;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid #660033;
+      background-color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 22px;
+    }
+    .card-front {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FFF7FA 100%);
+    }
+    .card-back {
+      background-color: #660033;
+      color: #FFFFFF;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-title {
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 0.06em;
+      color: #660033;
+      text-transform: uppercase;
+    }
+    .side-tag {
+      font-size: 11px;
+      font-weight: bold;
+      color: #660033;
+      opacity: 0.75;
+    }
+    .card-body {
+      margin: 6px 0;
+    }
+    .card-name {
+      margin: 0;
+      font-size: 20px;
+      font-weight: bold;
+      color: #1A1A1A;
+    }
+    .card-role {
+      margin: 3px 0 0;
+      font-size: 13px;
+      font-weight: bold;
+      color: #660033;
+    }
+    .card-certs {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: #333333;
+    }
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: #1A1A1A;
+    }
+    .card-line {
+      margin: 0;
+    }
+    .field-label {
+      font-weight: bold;
+    }
+    .back-emblem-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .back-org {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      color: #FFFFFF;
+    }
+    .back-note {
+      margin: 4px 0 0;
+      font-size: 12px;
+      color: #F4DCE6;
+    }
+    .actions-panel {
+      background-color: #FFFFFF;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid #D5D8DC;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .contact-link {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 6px;
+      background-color: #F8F9FA;
+      border: 1px solid #A6A8AB;
+      color: #1A1A1A;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .save-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      font-weight: bold;
+      color: #000000;
+      background-color: #E2E4E6;
+      border: 2px solid #A6A8AB;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .save-btn:active {
+      background-color: #C7CACD;
+    }
+  </style>
+</head>
+<body>
+  <main class="page-container">
+    <section class="cards-stack" aria-label="Business Card Front and Back">
+      <article class="card-frame card-front" aria-label="Business Card Front">
+        <div class="card-header">
+          <div class="brand-row">
+            <svg width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Micro Analog Inc. emblem">
+              <rect x="2" y="2" width="24" height="24" rx="5" fill="#660033" />
+              <path d="M7 18V10l7 5 7-5v8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" />
+            </svg>
+            <span class="brand-title">Micro Analog Inc.</span>
+          </div>
+          <span class="side-tag">FRONT</span>
+        </div>
+        <div class="card-body">
+          <h1 class="card-name">Sample</h1>
+          <p class="card-role">Sample Title</p>
+          <p class="card-certs">Sample Cert</p>
+        </div>
+        <div class="card-footer">
+          <p class="card-line"><span class="field-label">Desk:</span> 0123456789</p>
+          <p class="card-line"><span class="field-label">Fax:</span> 0123456789</p>
+          <p class="card-line"><span class="field-label">Email:</span> sample@micro-analog.com</p>
+        </div>
+      </article>
+
+      <article class="card-frame card-back" aria-label="Business Card Back">
+        <div class="back-emblem-wrap">
+          <svg width="56" height="40" viewBox="0 0 56 40" role="img" aria-label="Micro Analog Inc. back mark">
+            <rect x="2" y="2" width="52" height="36" rx="8" fill="none" stroke="#FFFFFF" stroke-width="2.5" />
+            <circle cx="28" cy="20" r="8" fill="#FFFFFF" />
+          </svg>
+          <p class="back-org">MICRO ANALOG INC.</p>
+          <p class="back-note">Certifications: Sample Cert</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="actions-panel" aria-label="Contact Actions">
+      <div class="contact-links">
+        <a class="contact-link" href="tel:0123456789">Desk Phone: 0123456789</a>
+        <a class="contact-link" href="tel:0123456789">Fax: 0123456789</a>
+        <a class="contact-link" href="mailto:sample@micro-analog.com">Email: sample@micro-analog.com</a>
+      </div>
+      <button id="save-contact-btn" class="save-btn" type="button">SAVE CONTACT</button>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var saveButton = document.getElementById('save-contact-btn');
+      if (!saveButton) {
+        return;
+      }
+      saveButton.addEventListener('click', function () {
+        var vCardContent = "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Sample;;;;\r\nFN:Sample\r\nORG:Micro Analog Inc.\r\nTITLE:Sample Title\r\nNOTE:Certifications\\: Sample Cert\r\nTEL;TYPE=WORK,VOICE:0123456789\r\nTEL;TYPE=WORK,FAX:0123456789\r\nEMAIL;TYPE=PREF,INTERNET:sample@micro-analog.com\r\nEND:VCARD";
+        var fileName = "Sample.vcf";
+        var blob = new Blob([vCardContent], { type: 'text/vcard;charset=utf-8' });
+        var objectUrl = URL.createObjectURL(blob);
+        var anchor = document.createElement('a');
+        anchor.href = objectUrl;
+        anchor.download = fileName;
+        document.body.appendChild(anchor);
+        anchor.click();
+        document.body.removeChild(anchor);
+        setTimeout(function () {
+          URL.revokeObjectURL(objectUrl);
+        }, 1000);
+      });
+    })();
+  </script>
+</body>
+</html>
